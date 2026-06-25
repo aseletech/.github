@@ -9,7 +9,7 @@
 **A women's health companion built for African women.**
 Track your cycle and symptoms, see the patterns that take years to notice on your own, and walk into a doctor's appointment prepared.
 
-[🩺 **Open the app → asele.health**](https://asele.health)
+[🩺 **Open the web app → asele.health**](https://asele.health) · [🤖 **Get it on Google Play**](https://play.google.com/store/apps/details?id=com.asele.app&hl=en)
 
 [🌐 Website](https://asele.tech) · [📸 Instagram](https://instagram.com/asele.tech) · [💼 LinkedIn](https://linkedin.com/company/asele) · [🎵 TikTok](https://tiktok.com/@asele.health) · [▶️ YouTube](https://youtube.com/@asele.health)
 
@@ -50,11 +50,11 @@ We do not sell health data. We do not use it for advertising. The business is su
 
 ## 📈 Where we are
 
-250 users · featured by Women of Wearables · WomHub Africa Innovation Fellowship (2024) · AWEC Cohort 8 (2025) · NVIDIA Inception · Corti for Startups. Web app live, mobile in development.
+Featured by Women of Wearables · WomHub Africa Innovation Fellowship (2024) · AWEC Cohort 8 (2025) · NVIDIA Inception · Corti for Startups. Web app and Android app live, iOS in development.
 
 ## 👥 The team
 
-**Gigi Kenneth** (CEO, biochemistry + health-tech) · **Kenoye Okagua** (CTO, software engineering) · **Queeneth Uti** (Community, Lagos).
+**Gigi Kenneth** (CEO, biochemistry + health-tech) · **Kenoye Okagua** (CTO, software engineering) · **Queeneth Uti** (Community + Partnerships).
 
 The name comes from the founder's mother. It reflects care across generations.
 
