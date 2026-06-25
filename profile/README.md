@@ -50,11 +50,11 @@ We do not sell health data. We do not use it for advertising. The business is su
 
 ## 📈 Where we are
 
-250 users · featured by Women of Wearables · WomHub Africa Innovation Fellowship (2024) · AWEC Cohort 8 (2025). Web app live, mobile in development.
+Featured by Women of Wearables and Founderland · WomHub Africa Innovation Fellowship (2024) · AWEC Cohort 8 (2025). Web app live, mobile in development.
 
 ## 👥 The team
 
-**Gigi Kenneth** (CEO, biochemistry + health-tech) · **Kenoye Okagua** (CTO, software engineering) · **Queeneth Uti** (Community, Lagos).
+**Gigi Kenneth** (CEO, biochemistry + health-tech) · **Kenoye Okagua** (CTO, software engineering) · **Queeneth Uti** (Community + Partnerships).
 
 The name comes from the founder's mother. It reflects care across generations.
 
