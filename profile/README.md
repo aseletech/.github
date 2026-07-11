@@ -9,7 +9,7 @@
 **A women's health companion built for African women.**
 Track your cycle and symptoms, see the patterns that take years to notice on your own, and walk into a doctor's appointment prepared.
 
-[🩺 **Open the web app → asele.health**](https://asele.health) · [🤖 **Get it on Google Play**](https://play.google.com/store/apps/details?id=com.asele.app&hl=en)
+[🩺 **Open the web app → asele.health**](https://asele.health) · [🤖 **Get it on Google Play**](https://play.google.com/store/apps/details?id=com.asele.app&hl=en) · [🍎 **Get it on App Store**](https://apps.apple.com/us/app/asele/id6760226464)
 
 [🌐 Website](https://asele.tech) · [📸 Instagram](https://instagram.com/asele.tech) · [💼 LinkedIn](https://linkedin.com/company/asele) · [🎵 TikTok](https://tiktok.com/@asele.health) · [▶️ YouTube](https://youtube.com/@asele.health)
 
